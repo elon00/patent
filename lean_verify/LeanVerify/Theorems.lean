@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms patent_reentrancy_blocked
+#print axioms patent_underpaid_rejected
+#print axioms patent_zero_owner_rejected
+#print axioms patent_mint_preserves_cap
+#print axioms patent_mint_conserves_supply_diff
+end LeanVerify
